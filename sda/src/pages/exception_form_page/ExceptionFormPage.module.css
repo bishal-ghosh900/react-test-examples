@@ -1,0 +1,98 @@
+.exceptionFormPage {
+  padding-top: 100px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 50px;
+}
+
+.exceptionFormPage > form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.inputFieldsContainer {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  justify-content: center;
+  align-content: center;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+.save {
+  background-color: rgb(255, 102, 0);
+  color: white;
+  width: 100px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-top: 50px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.back {
+  background-color: rgb(255, 102, 0);
+  color: white;
+  width: 100px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-top: 50px;
+  outline: none;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btnContainer{
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.required{
+  width: 100%;
+  height: 30px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  color: red;
+}
+
+.fileList {
+  margin-top: 30px;
+}
+
+@media only screen and (max-width: 1150px) {
+  .inputFieldsContainer {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    place-items: center;
+    column-gap: 30px;
+    row-gap: 30px;
+  }
+}
+
+@media only screen and (max-width: 860px) {
+  .inputFieldsContainer {
+    display: grid;
+    grid-template-columns: auto auto;
+    place-items: center;
+    column-gap: 30px;
+    row-gap: 30px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+    .inputFieldsContainer {
+      display: grid;
+      grid-template-columns: auto;
+      place-items: center;
+      column-gap: 30px;
+      row-gap: 30px;
+    }
+  }

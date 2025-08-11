@@ -1,0 +1,20 @@
+.inputDropdown {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.inputDropdown > label {
+    margin-left: 5px;
+    margin-bottom: 2px;
+}
+
+.inputDropdown > select {
+    width: 250px;
+    height: 40px;
+    padding: 10px;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid orange;
+}

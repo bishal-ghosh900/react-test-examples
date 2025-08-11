@@ -1,0 +1,19 @@
+.inputTextfield {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.inputTextfield > label {
+    margin-left: 5px;
+    margin-bottom: 2px;
+}
+
+.inputTextfield > input {
+    width: 250px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid orange;
+}

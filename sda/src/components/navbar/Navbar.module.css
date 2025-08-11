@@ -1,0 +1,50 @@
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    width: 100%;
+    background-color: rgb(255, 102, 0);
+    padding: 10px;
+    z-index: 2;
+}
+
+
+
+.appTitle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.appTitle > P {
+    font-family: "Special Gothic Expanded One", sans-serif;
+    color: white;
+    margin-left: 20px;
+    font-size: 1.1rem;
+}
+
+.ingLogo {
+    width: 60px;
+}
+
+.username {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 1rem;
+    font-weight: 100;
+    font-family: "Special Gothic Expanded One", sans-serif;
+}
+
+.userIcon {
+    margin-right: 8px;
+}
